@@ -11,6 +11,12 @@ export default function Home() {
         <p className="text-center text-gray-600">
           Next.js and React are set up and ready to go!
         </p>
+        <p className="text-center text-gray-600">
+          I am a software engineer with a passion for building web applications.
+        </p>
+        <p className="text-center text-gray-600">
+          i have 5 years of experience in software development.
+        </p>
       </div>
     </main>
   );
